@@ -29,3 +29,9 @@ Nie wieder *„keine Ahnung, du?“* – die App für gemeinsame Abende, Kochide
 ### 🔒 Fokus
 - **Privacy First**: 100 % lokale Speicherung, 0 Tracker, kein Konto nötig
 - **Native iOS-Experience**: Entwickelt für iOS 17+ mit Fokus auf klares Design & einfache Bedienung
+
+---
+
+### 🚀 Support & Roadmap
+- **Ko-fi**: [ko-fi.com/odinwagner](https://ko-fi.com/odinwagner)
+- **Android on Kickstarter**: [Was machen wir? für Android](https://www.kickstarter.com/projects/odinwagner/was-machen-wir-fur-android)
