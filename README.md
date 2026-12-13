@@ -18,10 +18,10 @@ Nie wieder *„keine Ahnung, du?“* – die App für gemeinsame Abende, Kochide
 
 | Bereich | Umfang |
 | :--- | :--- |
-| 🍽️ **Rezepte** | **600 Rezepte** aus **28 Länderküchen** |
-| 🎯 **Unternehmungen** | **16 kuratierte Ideen** & **Abendplaner** |
-| 🗓️ **Planung** | **Wochenplan & Einkaufsliste** |
-| 📍 **Umgebung** | **Orte in der Nähe** (lokale Speicherung) |
+| 🍽️ **Rezepte** | **1.000 Rezepte** aus **63 Länderküchen** |
+| 🎯 **Unternehmungen** | **50+ kuratierte Ideen** & **Abendplaner** |
+| 🗓️ **Planung** | **Gemeinsamer Wochenplan auf 2+ Geräten** (iCloud) & **Einkaufsliste** |
+| 📍 **Umgebung** | **Orte in der Nähe** (lokal gespeichert) |
 
 ---
 
