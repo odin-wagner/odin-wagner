@@ -6,6 +6,7 @@
 
 [![App Store](https://img.shields.io/badge/App_Store-Was_machen_wir%3F-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/de/app/was-machen-wir/id6822434548)
 [![Website](https://img.shields.io/badge/Website-by--zeus.com-E11D48?style=for-the-badge&logo=safari&logoColor=white)](https://www.by-zeus.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Odin_Wagner-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/odin-wagner/)
 [![Kontakt](https://img.shields.io/badge/E--Mail-odin%40by--zeus.com-18181B?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:odin@by-zeus.com)
 
 </div>
