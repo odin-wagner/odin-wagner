@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, ich bin Odin Wagner (BY ZEUS) 👋
 
-<!--
-**The-kek/The-kek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich entwickle **„Was machen wir?“** – die kostenlose iPhone-App für gemeinsame Abende, Kochideen und spontane Unternehmungen (iOS 17+, ohne Werbung, ohne Anmeldung und ohne Datenerfassung).
 
-Here are some ideas to get you started:
+- 📱 **App Store**: [Was machen wir? für iOS laden](https://apps.apple.com/de/app/was-machen-wir/id6822434548)
+- 🌐 **Website**: [www.by-zeus.com](https://www.by-zeus.com)
+- ✉️ **Kontakt**: odin@by-zeus.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Was in der App steckt
+- **600 Rezepte** aus **28 Länderküchen**
+- **16 Unternehmungen** & **Abendplaner**
+- **Wochenplan & Einkaufsliste**
+- **Orte in der Nähe** – komplett lokal gespeichert
