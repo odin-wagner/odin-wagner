@@ -1,13 +1,30 @@
-# Hey, ich bin Odin Wagner (BY ZEUS) 👋
+<div align="center">
 
-Ich entwickle **„Was machen wir?“** – die kostenlose iPhone-App für gemeinsame Abende, Kochideen und spontane Unternehmungen (iOS 17+, ohne Werbung, ohne Anmeldung und ohne Datenerfassung).
+# Odin Wagner · BY ZEUS
 
-- 📱 **App Store**: [Was machen wir? für iOS laden](https://apps.apple.com/de/app/was-machen-wir/id6822434548)
-- 🌐 **Website**: [www.by-zeus.com](https://www.by-zeus.com)
-- ✉️ **Kontakt**: odin@by-zeus.com
+**iOS-Entwickler aus Deutschland · Entwickler von „Was machen wir?“**
 
-### Was in der App steckt
-- **600 Rezepte** aus **28 Länderküchen**
-- **16 Unternehmungen** & **Abendplaner**
-- **Wochenplan & Einkaufsliste**
-- **Orte in der Nähe** – komplett lokal gespeichert
+[![App Store](https://img.shields.io/badge/App_Store-Was_machen_wir%3F-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/de/app/was-machen-wir/id6822434548)
+[![Website](https://img.shields.io/badge/Website-by--zeus.com-E11D48?style=for-the-badge&logo=safari&logoColor=white)](https://www.by-zeus.com)
+[![Kontakt](https://img.shields.io/badge/E--Mail-odin%40by--zeus.com-18181B?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:odin@by-zeus.com)
+
+</div>
+
+---
+
+### 📱 „Was machen wir?“ (iOS 17+ · Kostenlos)
+
+Nie wieder *„keine Ahnung, du?“* – die App für gemeinsame Abende, Kochideen und spontane Unternehmungen. Komplett ohne Werbung, ohne Anmeldung und ohne Datenerfassung.
+
+| Bereich | Umfang |
+| :--- | :--- |
+| 🍽️ **Rezepte** | **600 Rezepte** aus **28 Länderküchen** |
+| 🎯 **Unternehmungen** | **16 kuratierte Ideen** & **Abendplaner** |
+| 🗓️ **Planung** | **Wochenplan & Einkaufsliste** |
+| 📍 **Umgebung** | **Orte in der Nähe** (lokale Speicherung) |
+
+---
+
+### 🔒 Fokus
+- **Privacy First**: 100 % lokale Speicherung, 0 Tracker, kein Konto nötig
+- **Native iOS-Experience**: Entwickelt für iOS 17+ mit Fokus auf klares Design & einfache Bedienung
